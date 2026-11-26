@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span>✦</span> PromptCraft AI
+            </div>
+
+            <p class="tagline">
+                Create smarter AI prompts in seconds.
+            </p>
+        </header>
+
+        <!-- Main Section -->
+        <main>
+
+            <section class="intro">
+                <h1>AI Prompt Generator</h1>
+
+                <p>
+                    Turn your ideas into powerful AI prompts.
+                    Fill in the details below and generate your prompt!
+                </p>
+            </section>
+
+            <!-- Input Form -->
+            <section class="form-section">
+
+                <div class="section-heading">
+                    <h2>Build Your Prompt</h2>
+                    <span class="step">5 STEPS</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="role">01. Role</label>
+
+                    <input
+                        type="text"
+                        id="role"
+                        placeholder="Example: Act as a computer science teacher"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="task">02. Task</label>
+
+                    <textarea
+                        id="task"
+                        placeholder="Example: Explain Python programming"
+                    ></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="context">03. Context</label>
+
+                    <textarea
+                        id="context"
+                        placeholder="Example: I am a first-year college student and a beginner."
+                    ></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="constraints">04. Constraints</label>
+
+                    <textarea
+                        id="constraints"
+                        placeholder="Example: Use simple English and give two examples."
+                    ></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="format">05. Output Format</label>
+
+                    <select id="format">
+                        <option value="">Choose output format</option>
+                        <option value="Paragraph">Paragraph</option>
+                        <option value="Bullet points">Bullet Points</option>
+                        <option value="Numbered list">Numbered List</option>
+                        <option value="Table">Table</option>
+                        <option value="JSON">JSON</option>
+                        <option value="Markdown">Markdown</option>
+                        <option value="Step-by-step explanation">
+                            Step-by-step explanation
+                        </option>
+                    </select>
+                </div>
+
+                <!-- Buttons -->
+                <div class="button-group">
+
+                    <button id="generateBtn" class="generate-btn">
+                        ✨ Generate Prompt
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear All
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+
+                <div class="section-heading">
+                    <h2>Your Generated Prompt</h2>
+                    <span class="output-label">OUTPUT</span>
+                </div>
+
+                <div class="output-box">
+
+                    <p id="output">
+                        Your generated prompt will appear here...
+                    </p>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button id="copyBtn" class="copy-btn">
+                        📋 Copy Prompt
+                    </button>
+
+                </div>
+
+                <p id="message"></p>
+
+            </section>
+
+            <!-- Sample Prompt -->
+            <section class="sample-section">
+
+                <h2>💡 Sample Prompt</h2>
+
+                <div class="sample-box">
+
+                    <p>
+                        <strong>Role:</strong>
+                        Act as a friendly computer science teacher.
+                    </p>
+
+                    <p>
+                        <strong>Task:</strong>
+                        Explain artificial intelligence.
+                    </p>
+
+                    <p>
+                        <strong>Context:</strong>
+                        I am a first-year college student.
+                    </p>
+
+                    <p>
+                        <strong>Constraints:</strong>
+                        Use simple English and give three examples.
+                    </p>
+
+                    <p>
+                        <strong>Output Format:</strong>
+                        Bullet points.
+                    </p>
+
+                    <button id="sampleBtn" class="sample-btn">
+                        Use This Sample
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                © 2026 PromptCraft AI | Made for College Students
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

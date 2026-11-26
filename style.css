@@ -1,0 +1,300 @@
+
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fc;
+    color: #202943;
+    line-height: 1.6;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #facc15;
+}
+
+.tagline {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #e0e7ff;
+}
+
+/* Introduction */
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #64748b;
+}
+
+/* Form and Output Sections */
+
+.form-section,
+.output-section,
+.sample-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* Section Heading */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2,
+.sample-section h2 {
+    font-size: 21px;
+    color: #1e3a8a;
+}
+
+.step,
+.output-label {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    background: #f8fafc;
+    transition: 0.3s;
+}
+
+.input-group textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: #6366f1;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+}
+
+/* Buttons */
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+.generate-btn {
+    flex: 1;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+}
+
+.generate-btn:hover {
+    opacity: 0.9;
+}
+
+.clear-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.clear-btn:hover {
+    background: #fecaca;
+}
+
+.copy-btn {
+    background: #16a34a;
+    color: white;
+    width: 100%;
+}
+
+.copy-btn:hover {
+    background: #15803d;
+}
+
+/* Output Box */
+
+.output-box {
+    background: #f1f5ff;
+    border: 1px dashed #818cf8;
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 130px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#output {
+    color: #334155;
+    font-size: 15px;
+}
+
+/* Message */
+
+#message {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #16a34a;
+}
+
+/* Sample Section */
+
+.sample-section h2 {
+    margin-bottom: 15px;
+}
+
+.sample-box {
+    background: #f8fafc;
+    padding: 18px;
+    border-left: 4px solid #6366f1;
+    border-radius: 8px;
+}
+
+.sample-box p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.sample-btn {
+    margin-top: 10px;
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.sample-btn:hover {
+    background: #c7d2fe;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 15px 12px;
+    }
+
+    .intro h1 {
+        font-size: 25px;
+    }
+
+    .form-section,
+    .output-section,
+    .sample-section {
+        padding: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .generate-btn,
+    .clear-btn,
+    .copy-btn {
+        width: 100%;
+    }
+
+}
